@@ -1,0 +1,13 @@
+# Credentials and secrets
+.env
+*.env
+secrets.json
+
+# PII data exports (belong in Google Drive, not git)
+**/*.csv
+**/*.xlsx
+**/*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
